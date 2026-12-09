@@ -1,0 +1,26 @@
+# 编译产物与临时文件
+*.exe
+*.o
+*.log
+build/
+diag.cpp
+diag.exe
+diag.log
+run.log
+
+# 运行时状态（用户切换特效/自启后自动写入，不应入库）
+config.ini
+
+# C# 设置器编译产物
+settings/**/bin/
+settings/**/obj/
+
+# 安装程序打包（构建产物与中间目录不入库，仅保留 setup.iss 脚本）
+dist/stage/
+dist/publish/
+dist/*.exe
+
+# 工作区本地记忆（agent 工作日志，不入库）
+.workbuddy/
+
+# 注意：third_party/ 纳入版本管理（含 Lua + sol2 源码），保证可复现构建

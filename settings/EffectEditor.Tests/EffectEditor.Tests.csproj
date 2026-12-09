@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>EffectEditor.Tests</RootNamespace>
+    <AssemblyName>EffectEditor.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\EffectEditor\FxGenerator.cs" Link="FxGenerator.cs" />
+    <Compile Include="..\EffectEditor\FxImporter.cs" Link="FxImporter.cs" />
+    <Compile Include="..\EffectEditor\FxExporter.cs" Link="FxExporter.cs" />
+    <Compile Include="..\EffectEditor\ConfigIo.cs" Link="ConfigIo.cs" />
+    <Compile Include="..\EffectEditor\PathUtils.cs" Link="PathUtils.cs" />
+    <Compile Include="..\EffectEditor\PackageEditor.cs" Link="PackageEditor.cs" />
+  </ItemGroup>
+
+</Project>
